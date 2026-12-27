@@ -1,0 +1,1 @@
+652ce0512b597ff3ecd5295a223c6c0f96064d7092d87d5644689ba5c5918358  TCG-Game-Store-Simulator-v0.12.79-win64.exe
