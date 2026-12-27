@@ -6,7 +6,7 @@ Open packs, build your collection, stock the shelves and grow your own card shop
 
 Download the **win64.exe** file under Releases. Open it to play offline. This is an unsigned x64 Windows launcher for the HTML game. No separate game download, installer or administrator access is needed. It uses Microsoft Edge in an app window when available and otherwise requests the default HTML browser.
 
-The launcher writes the bundled game to `%LOCALAPPDATA%\TCG Game Store Simulator\game.html` each time. It exits after requesting the window. The game can also be opened directly from game.html without the launcher.
+The launcher writes the bundled game to `%LOCALAPPDATA%\TCG Game Store Simulator\game.html` each time. It exits after requesting the window. The game can also be opened directly from index.html without the launcher.
 
 ## Saves
 
